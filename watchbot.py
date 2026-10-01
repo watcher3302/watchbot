@@ -1,8 +1,8 @@
 """watchbot: mean reversion on a single pair. paper trading only."""
 import csv, statistics, sys
 
-WINDOW = 20
-BAND = 2.0
+WINDOW = 14
+BAND = 1.8
 
 def signals(closes):
     for i in range(WINDOW, len(closes)):
